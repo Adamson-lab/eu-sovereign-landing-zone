@@ -1,0 +1,4 @@
+platform_subscription_id = "00000000-0000-0000-0000-000000000000"
+tenant_root_group_id     = "00000000-0000-0000-0000-000000000000"
+admin_object_ids         = ["00000000-0000-0000-0000-000000000000"]
+strict_eu_only           = true

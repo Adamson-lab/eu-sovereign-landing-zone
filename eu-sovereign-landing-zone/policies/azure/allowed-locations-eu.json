@@ -1,0 +1,16 @@
+{
+  "properties": {
+    "displayName": "SOV: Deny resources outside approved EU locations",
+    "policyType": "Custom", "mode": "Indexed",
+    "metadata": {"category": "Sovereignty", "version": "1.0.0"},
+    "parameters": {"allowedLocations": {"type": "Array", "metadata": {"displayName": "Allowed locations"}}},
+    "policyRule": {
+      "if": {"allOf": [
+        {"field": "location", "notIn": "[parameters('allowedLocations')]"},
+        {"field": "location", "notEquals": "global"},
+        {"field": "type", "notEquals": "Microsoft.AzureActiveDirectory/b2cDirectories"}
+      ]},
+      "then": {"effect": "deny"}
+    }
+  }
+}

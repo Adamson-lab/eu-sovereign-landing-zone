@@ -1,0 +1,17 @@
+{
+  "properties": {
+    "displayName": "SOV: Storage must use customer-managed keys and no public network access",
+    "policyType": "Custom", "mode": "Indexed",
+    "metadata": {"category": "Sovereignty", "version": "1.0.0"},
+    "policyRule": {
+      "if": {"allOf": [
+        {"field": "type", "equals": "Microsoft.Storage/storageAccounts"},
+        {"anyOf": [
+          {"field": "Microsoft.Storage/storageAccounts/encryption.keySource", "notEquals": "Microsoft.Keyvault"},
+          {"field": "Microsoft.Storage/storageAccounts/publicNetworkAccess", "notEquals": "Disabled"}
+        ]}
+      ]},
+      "then": {"effect": "deny"}
+    }
+  }
+}

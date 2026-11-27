@@ -1,0 +1,9 @@
+{
+ "SOV-001": {"title":"EU data residency enforced at plan time","maps_to":["GDPR Art. 44-46","DORA Art. 28-30","EUCS (high) data location","BSI C5 COM-01","SecNumCloud 19.2"]},
+ "SOV-002": {"title":"Storage not publicly reachable, TLS 1.2+","maps_to":["NIS2 Art. 21(2)(h)","DORA Art. 9","BSI C5 CRY-02","ISO 27001 A.8.24"]},
+ "SOV-003": {"title":"Customer-controlled, HSM-backed key custody","maps_to":["GDPR Art. 32","DORA Art. 9(3)","EUCS KMS-*","BSI C5 CRY-03/04","SecNumCloud 10.x"]},
+ "SOV-005": {"title":"No direct internet exposure","maps_to":["NIS2 Art. 21(2)(e)","DORA Art. 9(2)","ISO 27001 A.8.20"]},
+ "SOV-006": {"title":"Data classification / ownership tagging","maps_to":["GDPR Art. 30","DORA Art. 8(1)","ISO 27001 A.5.9"]},
+ "SOV-007": {"title":"Time-boxed, ticketed policy exceptions","maps_to":["DORA Art. 5-6 (ICT risk governance)","ISO 27001 A.5.36"]},
+ "SOV-008": {"title":"Telemetry stays in EU, 365-day retention","maps_to":["DORA Art. 10, 17","NIS2 Art. 23","GDPR Art. 5(1)(e)"]}
+}

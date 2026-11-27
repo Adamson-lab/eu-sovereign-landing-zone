@@ -1,0 +1,8 @@
+{"resource_changes":[
+ {"address":"azurerm_resource_group.rogue","type":"azurerm_resource_group","change":{"actions":["create"],"after":{"location":"eastus","tags":{"owner":"dev"}}}},
+ {"address":"azurerm_storage_account.leaky","type":"azurerm_storage_account","change":{"actions":["create"],"after":{"location":"westeurope","public_network_access_enabled":true,"min_tls_version":"TLS1_0","tags":{"data_classification":"restricted","sovereignty_zone":"eu","owner":"x"}}}},
+ {"address":"azurerm_key_vault.weak","type":"azurerm_key_vault","change":{"actions":["create"],"after":{"location":"westeurope","sku_name":"standard","purge_protection_enabled":false,"tags":{"data_classification":"restricted","sovereignty_zone":"eu","owner":"x"}}}},
+ {"address":"azurerm_public_ip.pip","type":"azurerm_public_ip","change":{"actions":["create"],"after":{"location":"westeurope","tags":{"sov_exception":"CHG-1234","sov_exception_expiry":"2020-01-01"}}}},
+ {"address":"aws_db_instance.db","type":"aws_db_instance","change":{"actions":["create"],"after":{"availability_zone":"us-east-1a","storage_encrypted":true,"tags":{"owner":"x"}}}}
+],
+"configuration":{"provider_config":{"aws":{"expressions":{"region":{"constant_value":"us-east-1"}}}}}}

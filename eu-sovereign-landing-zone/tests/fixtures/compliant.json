@@ -1,0 +1,6 @@
+{"resource_changes":[
+ {"address":"azurerm_resource_group.core","type":"azurerm_resource_group","change":{"actions":["create"],"after":{"location":"germanywestcentral","tags":{"data_classification":"restricted","sovereignty_zone":"eu-de","owner":"platform"}}}},
+ {"address":"azurerm_storage_account.data","type":"azurerm_storage_account","change":{"actions":["create"],"after":{"location":"germanywestcentral","public_network_access_enabled":false,"min_tls_version":"TLS1_2","allow_nested_items_to_be_public":false,"tags":{"data_classification":"restricted","sovereignty_zone":"eu-de","owner":"platform"}}}},
+ {"address":"azurerm_key_vault.kv","type":"azurerm_key_vault","change":{"actions":["create"],"after":{"location":"germanywestcentral","sku_name":"premium","purge_protection_enabled":true,"public_network_access_enabled":false,"tags":{"data_classification":"restricted","sovereignty_zone":"eu-de","owner":"platform"}}}},
+ {"address":"azurerm_log_analytics_workspace.law","type":"azurerm_log_analytics_workspace","change":{"actions":["create"],"after":{"location":"germanywestcentral","internet_ingestion_enabled":false,"retention_in_days":365,"tags":{"data_classification":"restricted","sovereignty_zone":"eu-de","owner":"platform"}}}}
+]}
